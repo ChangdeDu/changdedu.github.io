@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-中国科学院自动化研究所副研究员，硕士生导师，北京中关村学院兼职导师，国家级青年人才，小米青年学者。从事人工智能、NeuroAI、脑机接口与脑机智能领域的研究，在神经信息编解码、多模态神经计算、机器心智与人机认知对齐等方面发表了50多篇高水平论文，如 Nature Machine Intelligence、IEEE TPAMI、ICLR、ICML、NeurIPS等。主持国家自然科学基金青年基金（B类）(原国家优青)，面上项目、专项项目，国家科技重大专项子课题等项目。担任 Nature, Science, Nature Human Behaviour, TPAMI等期刊的审稿人，担任《The Innovation Informatics》青年编委，中国自动化学会模式识别与机器智能专委会委员。曾获得2026中国脑机智能科学新星、2025小米青年学者、中科院院长奖、2021年AI华人新星百强、IEEE ICME 2019 最佳论文奖（亚军）、研究成果被《MIT Technology Review》等科技媒体头条报道。
+中国科学院自动化研究所副研究员，北京中关村学院兼职导师，国家级青年人才，小米青年学者。从事人工智能、NeuroAI、脑机接口与脑机智能领域的研究，在神经信息编解码、多模态神经计算、机器心智与人机认知对齐等方面发表了50多篇高水平论文，如 Nature Machine Intelligence、IEEE TPAMI、ICLR、ICML、NeurIPS等。主持国家自然科学基金青年基金（B类）(原国家优青)，面上项目、专项项目，国家科技重大专项子课题等项目。担任 Nature, Science, Nature Human Behaviour, TPAMI等期刊的审稿人，担任《The Innovation Informatics》青年编委，中国自动化学会模式识别与机器智能专委会委员。曾获得2026中国脑机智能科学新星、2025小米青年学者、中科院院长奖、2021年AI华人新星百强、IEEE ICME 2019 最佳论文奖（亚军）、研究成果被《MIT Technology Review》等科技媒体头条报道。
 
 # 研究概述
 我的研究致力于探索智能的本质，聚焦于生物智能与人工智能的交叉前沿，通过神经科学、认知科学与人工智能的深度融合，揭示大脑信息处理的基本原理，并以此推动新一代人工智能的发展。研究主要围绕三个相互关联的方向展开：**理解脑**、**启发AI**、**融合智能**。
