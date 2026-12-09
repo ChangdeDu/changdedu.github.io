@@ -24,11 +24,11 @@ redirect_from:
 # News
 - 2026.10: 获得2026[**“中国脑机智能科学新星”**](https://mp.weixin.qq.com/s/e9Jzcg2lpsjm-yej45VlNg)称号
 
-- 2026.10: Our paper "Multimodal large language models converge toward the human-like geometry of abstract emotion" was accepted by **Nature Machine Intelligence**
+- 2026.10: Our paper "Multimodal large language models converge toward the human-like geometry of abstract emotion" was published on [**Nature Machine Intelligence**](https://www.nature.com/articles/s42256-026-01338-1)
 
 - 2026.09: Our paper "Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions" was accepted by **NeurIPS 2026**
 
-- 2026.09：New invited News&Views paper "Steering machine reasoning with brain signals" was published in [**Nature Machine Intelligence**](https://www.nature.com/articles/s42256-026-01302-z)
+- 2026.09：New invited News&Views paper "Steering machine reasoning with brain signals" was published on [**Nature Machine Intelligence**](https://www.nature.com/articles/s42256-026-01302-z)
 
 - 2026.08: 获得国家自然科学青年科学基金项目（B类）（原国家优青）
 
@@ -68,7 +68,7 @@ redirect_from:
 ### [[Google Scholar]](https://scholar.google.com/citations?user=ef2EFsYAAAAJ&hl=zh-CN) [[DBLP]](https://dblp.org/pid/178/4485.html)
 
 ## 2026
--  **Changde Du**#, Yizhuo Lu#, Zhongyu Huang, Yi Sun, Zisen Zhou, Shaozheng Qin, and Huiguang He. Multimodal large language models converge toward the human-like geometry of abstract emotion. **Nature Machine Intelligence**, 2026 （Accepted, Co-first author）
+-  **Changde Du**#, Yizhuo Lu#, Zhongyu Huang, Yi Sun, Zisen Zhou, Shaozheng Qin, and Huiguang He. Multimodal large language models converge toward the human-like geometry of abstract emotion. **Nature Machine Intelligence**, 2026 <br>[[PDF]](https://www.nature.com/articles/s42256-026-01338-1) [[Code]](https://github.com/ReedOnePeck/MLLM_Emotion/tree/main) [[Data]](https://osf.io/wtp98/overview) [[自动化所]](https://mp.weixin.qq.com/s/7z7NDzavs3TmzoTk3hH4dQ) [[中科院]](https://www.cas.cn/cm/202612/t20261208_5125848.shtml) [[新华社]](https://h.xinhuaxmt.com/vh512/share/13409606?docid=13409606&newstype=1001&d=1352957&channel=weixin&time=1796649735109)
 
 - Ning E, **Changde Du**, Yizhuo Lu, Huiguang He. Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions. The Fortieth Annual Conference on Neural Information Processing Systems (**NeurIPS 2026**) (Co-first author) 
 <br>[[Project]](https://ening-open.github.io/profile/pages/neurips/cogalign/index.html) [[PDF]](https://ening-open.github.io/profile/pages/neurips/cogalign/index.html) [[Code]](https://github.com/ening-open/CogAlign)
