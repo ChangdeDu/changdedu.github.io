@@ -68,6 +68,9 @@ redirect_from:
 ### [[Google Scholar]](https://scholar.google.com/citations?user=ef2EFsYAAAAJ&hl=zh-CN) [[DBLP]](https://dblp.org/pid/178/4485.html)
 
 ## 2026
+- Hang Chen, Yizhuo Lu, **Changde Du**, Yaozhi Wen, Huiguang He. UniMind: Disentangling Neural Representations for Unified Multi-Subject Video
+Decoding with Generalizable Adaptation. Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI 2027**) 
+
 -  **Changde Du**#, Yizhuo Lu#, Zhongyu Huang, Yi Sun, Zisen Zhou, Shaozheng Qin, and Huiguang He. [**Multimodal large language models converge toward the human-like geometry of abstract emotion**](https://www.nature.com/articles/s42256-026-01338-1). **Nature Machine Intelligence**, 2026 <br>[[PDF]](https://www.nature.com/articles/s42256-026-01338-1) [[Code]](https://github.com/ReedOnePeck/MLLM_Emotion/tree/main) [[Data]](https://osf.io/wtp98/overview) [[自动化所]](https://mp.weixin.qq.com/s/7z7NDzavs3TmzoTk3hH4dQ) [[中科院]](https://www.cas.cn/cm/202612/t20261208_5125848.shtml) [[新华社]](https://h.xinhuaxmt.com/vh512/share/13409606?docid=13409606&newstype=1001&d=1352957&channel=weixin&time=1796649735109)
 
 - Ning E, **Changde Du**, Yizhuo Lu, Huiguang He. Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions. The Fortieth Annual Conference on Neural Information Processing Systems (**NeurIPS 2026**) (Co-first author) 
